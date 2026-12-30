@@ -1,5 +1,5 @@
-# Untitled
-Lucas AndrasaK
+# College Conference Weighted wrc+
+Lucas Andrasak
 
 ## Introduction:
 

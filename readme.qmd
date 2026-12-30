@@ -1,6 +1,6 @@
 ---
-title: "Untitled"
-author: "Lucas AndrasaK"
+title: "College Conference Weighted wrc+"
+author: "Lucas Andrasak"
 format: gfm
 ---
 
